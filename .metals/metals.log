@@ -903,3 +903,264 @@ Exception in thread "pool-472-thread-1" java.lang.InterruptedException
 2025.12.12 00:27:06 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\ITTAGE.scala. Using presentation compiler with project's scala-library version: 3.3.6
 2025.12.12 00:27:12 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\ITTAGE.scala. Using presentation compiler with project's scala-library version: 3.3.6
 2025.12.12 00:27:26 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\ITTAGE.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.13 00:36:06 INFO  Started: Metals version 1.6.4 in folders 'C:\Users\chauncy\Desktop\xiangshan-xv' for client Cursor 1.105.1.
+2025.12.13 00:36:11 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2025.12.13 00:36:12 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\ITTAGE.scala. Using presentation compiler with project's scala-library version: 3.3.6
+12月 13, 2025 9:05:26 下午 org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+信息: Unsupported notification method: $/setTrace
+12月 13, 2025 10:05:40 下午 org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+信息: Unsupported notification method: $/setTrace
+2025.12.14 20:33:15 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\ITTAGE.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 20:33:21 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\ITTAGE.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.14 20:33:21 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\ITTAGE.scala. Using presentation compiler with project's scala-library version: 3.3.6
+12月 15, 2025 12:19:14 下午 org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+信息: Unsupported notification method: $/setTrace
+12月 15, 2025 2:09:56 下午 org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+信息: Unsupported notification method: $/setTrace
+2025.12.16 22:08:11 INFO  Started: Metals version 1.6.4 in folders 'C:\Users\chauncy\Desktop\xiangshan-xv' for client Cursor 1.105.1.
+2025.12.16 22:08:16 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2025.12.16 22:08:17 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\ITTAGE.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.16 22:08:18 INFO  Shutting down server
+2025.12.16 22:08:18 INFO  shutting down Metals
+2025.12.17 22:20:47 INFO  Started: Metals version 1.6.4 in folders 'C:\Users\chauncy\Desktop\xiangshan-xv' for client Cursor 1.105.1.
+2025.12.17 22:20:48 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2025.12.17 22:20:49 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\ITTAGE.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:33:17 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:33:17 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:35:22 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:35:32 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:35:33 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:35:45 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:35:48 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:35:48 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:35:50 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:35:59 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:36:20 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:36:24 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:36:26 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:36:28 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:38:11 INFO  Shutting down server
+2025.12.17 22:38:11 INFO  shutting down Metals
+2025.12.17 22:38:11 INFO  Exiting server
+2025.12.17 22:38:42 INFO  Started: Metals version 1.6.4 in folders 'C:\Users\chauncy\Desktop\xiangshan-xv' for client Cursor 1.105.1.
+2025.12.17 22:38:44 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2025.12.17 22:38:45 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:39:54 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:41:03 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:41:13 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\ITTAGE.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:41:16 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:41:16 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:41:16 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:41:16 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:41:16 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:41:19 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:41:19 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:41:19 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:41:21 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:41:21 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala
+2025.12.17 22:41:21 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:41:41 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:42:49 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:42:49 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala
+2025.12.17 22:42:49 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:42:50 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+12月 17, 2025 10:42:50 下午 org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+警告: Unmatched cancel notification for request id 62
+2025.12.17 22:45:11 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:45:28 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:45:28 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:45:29 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:45:29 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala
+2025.12.17 22:45:29 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:45:30 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:45:33 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:45:44 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:45:49 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:45:50 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:45:50 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:45:57 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:45:57 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:45:58 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:45:58 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala
+2025.12.17 22:45:58 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:45:58 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:46:12 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:46:15 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:46:45 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:46:50 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:46:52 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:47:18 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:48:38 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala
+2025.12.17 22:48:38 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:53:06 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:53:09 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:53:16 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:53:17 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala
+2025.12.17 22:53:17 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:53:18 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:53:26 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:53:26 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:53:26 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:53:26 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:53:26 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:53:26 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:53:29 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:53:31 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:53:31 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:53:31 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:53:33 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:53:39 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:53:41 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:53:41 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:53:45 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:53:46 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:53:46 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:54:02 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:54:09 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:54:14 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:54:21 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:54:24 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:54:26 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:54:30 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:54:32 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:54:35 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:55:01 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:55:01 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:55:02 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:55:02 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:55:03 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:55:07 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:55:07 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 22:55:11 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:04:26 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala
+2025.12.17 23:04:26 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:06:31 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:07:55 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:07:59 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:07:59 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:08:15 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:10:21 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala
+2025.12.17 23:10:21 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:10:29 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:11:50 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala
+2025.12.17 23:11:50 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:11:50 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:12:09 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:12:09 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:12:09 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:12:13 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:14:22 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala
+2025.12.17 23:14:22 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:14:27 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:14:31 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:14:32 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:14:32 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:15:20 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala
+2025.12.17 23:15:20 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:15:20 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:15:20 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:15:51 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala
+2025.12.17 23:15:51 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:15:51 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:16:13 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:16:38 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala
+2025.12.17 23:16:38 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:16:38 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:17:10 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala
+2025.12.17 23:17:10 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:17:18 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala
+2025.12.17 23:17:18 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:17:19 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:18:19 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala
+2025.12.17 23:18:19 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:18:19 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:20:52 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala
+2025.12.17 23:20:52 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:20:52 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:20:54 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:20:54 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:20:54 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:20:55 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:20:55 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:20:55 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:20:57 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:21:00 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:21:00 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:21:01 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:21:06 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala
+2025.12.17 23:21:07 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:21:47 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala
+2025.12.17 23:21:47 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:22:06 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\ITTAGE.scala
+2025.12.17 23:22:06 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\ITTAGE.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:22:10 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\ITTAGE.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:22:12 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\ITTAGE.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:22:15 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\ITTAGE.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:22:37 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\ITTAGE.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:22:49 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:22:49 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\SC.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:29:28 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala
+2025.12.17 23:29:28 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:29:32 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala
+2025.12.17 23:29:33 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:29:43 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:30:02 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:30:16 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\SC.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:30:17 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\FauFTB.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:30:16 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\FauFTB.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:30:17 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Composer.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:30:24 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala
+2025.12.17 23:30:24 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:30:24 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:34:42 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:54:01 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Composer.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:56:21 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Composer.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:56:22 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Composer.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:56:24 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Composer.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:56:30 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Composer.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:56:30 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:56:32 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:56:42 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala
+2025.12.17 23:56:42 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:56:47 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.17 23:56:47 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 00:03:32 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala
+2025.12.18 00:03:33 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 00:03:32 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 00:03:33 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 00:19:32 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala
+2025.12.18 00:19:32 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 00:19:32 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 00:19:32 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 00:19:35 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\BPU.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 00:20:04 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala
+2025.12.18 00:20:04 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 00:20:04 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 00:20:04 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 00:20:05 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 00:20:07 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 00:20:10 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 00:20:11 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 00:20:14 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 00:20:17 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 00:20:49 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\SC.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 00:20:50 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\SC.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 00:21:22 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\SC.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 00:21:25 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\SC.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 01:00:47 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala
+2025.12.18 01:00:47 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 01:15:07 WARN  no build target for: C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala
+2025.12.18 01:15:08 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 01:15:07 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 01:15:15 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 01:15:15 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 01:15:16 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 01:15:18 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 01:15:19 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 01:15:25 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 01:15:35 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 01:15:35 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 01:15:35 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 01:15:38 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 01:16:27 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
+2025.12.18 01:16:27 INFO  no build target found for C:\Users\chauncy\Desktop\xiangshan-xv\XiangShan\src\main\scala\xiangshan\frontend\Tage.scala. Using presentation compiler with project's scala-library version: 3.3.6
