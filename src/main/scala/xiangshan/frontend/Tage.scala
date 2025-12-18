@@ -39,6 +39,7 @@ import utility.sram.FoldedSRAMTemplate
 import utility.sram.SRAMConflictBehavior
 import xiangshan._
 
+
 // =================================================================================
 // 0. 文件导读：TAGE / TAGE-SC（Statistical Corrector）条件分支预测器
 // =================================================================================
@@ -439,7 +440,10 @@ class TageTable(
 
   val us = Module(new FoldedSRAMTemplate(
     Bool(),
+    // 逻辑行数：nRows / numBr
     set = nRowsPerBr,
+    // 物理折叠宽度：nRowsPerBr / uSRAMSize
+    // u 位单独放在一个小 SRAM 里，方便实现 tick 机制的批量复位
     width = uFoldedWidth,
     way = numBr,
     shouldReset = true,
