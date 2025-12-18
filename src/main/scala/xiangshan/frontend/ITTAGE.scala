@@ -36,26 +36,34 @@ import utility.mbist.MbistPipeline
 import utility.sram.FoldedSRAMTemplate
 import xiangshan._
 
+// =================================================================================
+// 1. ITTAGE 参数定义
+// =================================================================================
+
 trait ITTageParams extends HasXSParameter with HasBPUParameter {
 
-  val ITTageNTables    = ITTageTableInfos.size // Number of tage tables
-  val ITTageCtrBits    = 2
+  val ITTageNTables    = ITTageTableInfos.size // TAGE表的数量
+  val ITTageCtrBits    = 2                     // 饱和计数器位数
   val uFoldedWidth     = 16
   val TickWidth        = 8
   val ITTageUsBits     = 1
-  val TargetOffsetBits = 20
-  val RegionNums       = 16
-  val RegionBits       = VAddrBits - TargetOffsetBits
+  val TargetOffsetBits = 20                   // 目标地址的低位偏移量
+  val RegionNums       = 16                   // Region表的大小
+  val RegionBits       = VAddrBits - TargetOffsetBits // Region（高位地址）的宽度
   val RegionPorts      = 2
   def ctrNull(ctr: UInt, ctrBits: Int = ITTageCtrBits): Bool =
     ctr === 0.U
   def ctrUnconf(ctr: UInt, ctrBits: Int = ITTageCtrBits): Bool =
     ctr < (1 << (ctrBits - 1)).U
   val UAONA_bits = 4
-
+  // 拆分地址为 Region(高位) 和 Offset(低位)
   def targetGetRegion(target: UInt): UInt = target(VAddrBits - 1, TargetOffsetBits)
   def targetGetOffset(target: UInt): UInt = target(TargetOffsetBits - 1, 0)
 
+  // TAGE表的总位数
+  // 每个TAGE表的位数 = 有效位 + 标签位 + 饱和计数器位数 + U位 + 目标地址位数 + Region指针位数
+  // 每个TAGE表的位数 = 1 + t + ITTageCtrBits + ITTageUsBits + VAddrBits + log2Ceil(RegionNums)
+  // 所以TAGE表的总位数 = 每个TAGE表的位数 * TAGE表的数量 
   lazy val TotalBits: Int = ITTageTableInfos.map {
     case (s, h, t) => {
       s * (1 + t + ITTageCtrBits + ITTageUsBits + VAddrBits)
@@ -63,63 +71,71 @@ trait ITTageParams extends HasXSParameter with HasBPUParameter {
   }.sum
 }
 
+// =================================================================================
+// 2. 接口 Bundle 定义
+// =================================================================================
+
+// ITTageBundle是ITTage的输入和输出端口
 abstract class ITTageBundle(implicit p: Parameters)
     extends XSBundle with ITTageParams with BPUUtils
 
+// ITTageModule是ITTage的实现
 abstract class ITTageModule(implicit p: Parameters)
     extends XSModule with ITTageParams with BPUUtils {}
 
+// 预测请求，ITTageReq是ITTage的输入端口
 class ITTageReq(implicit p: Parameters) extends ITTageBundle {
-  val pc          = UInt(VAddrBits.W)
-  val folded_hist = new AllFoldedHistories(foldedGHistInfos)
+  val pc          = UInt(VAddrBits.W) // 程序计数器
+  val folded_hist = new AllFoldedHistories(foldedGHistInfos) // 折叠的历史
 }
 
+// ITTageOffset是ITTage的偏移量，压缩后的目标地址格式
 class ITTageOffset(implicit p: Parameters) extends ITTageBundle {
-  val offset      = UInt(TargetOffsetBits.W)
-  val pointer     = UInt(log2Ceil(RegionNums).W)
-  val usePCRegion = Bool()
+  val offset      = UInt(TargetOffsetBits.W)  // 20位：目标地址的低位偏移量
+  val pointer     = UInt(log2Ceil(RegionNums).W) // 4位：Region表的指针
+  val usePCRegion = Bool() // 标志位：如果为真，表示直接使用当前 PC 的高位作为 Region
 }
 
+// 单个 TAGE 表的响应
 class ITTageResp(implicit p: Parameters) extends ITTageBundle {
-  val ctr           = UInt(ITTageCtrBits.W)
-  val u             = UInt(ITTageUsBits.W)
-  val target_offset = new ITTageOffset()
+  val ctr           = UInt(ITTageCtrBits.W) // 饱和计数器
+  val u             = UInt(ITTageUsBits.W)  // U位
+  val target_offset = new ITTageOffset() // 压缩后的预测目标地址
 }
 
+// 更新请求，ITTageUpdate是ITTage的更新端口，在 Commit 阶段用来训练预测器
 class ITTageUpdate(implicit p: Parameters) extends ITTageBundle {
-  val pc    = UInt(VAddrBits.W)
-  val ghist = UInt(HistoryLength.W)
-  // update tag and ctr
-  val valid   = Bool()
-  val correct = Bool()
-  val alloc   = Bool()
-  val oldCtr  = UInt(ITTageCtrBits.W)
-  // update u
-  val uValid  = Bool()
-  val u       = Bool()
-  val reset_u = Bool()
-  // target
-  val target_offset     = new ITTageOffset()
-  val old_target_offset = new ITTageOffset()
+  val pc    = UInt(VAddrBits.W) // 程序计数器
+  val ghist = UInt(HistoryLength.W) // 历史
+  val valid   = Bool() // 有效标志
+  val correct = Bool() // 正确标志
+  val alloc   = Bool() // 分配标志
+  val oldCtr  = UInt(ITTageCtrBits.W) // 旧的饱和计数器
+  val uValid  = Bool() // U位有效标志
+  val u       = Bool() // U位
+  val reset_u = Bool() // 重置U位标志
+  val target_offset     = new ITTageOffset() // 压缩后的预测目标地址
+  val old_target_offset = new ITTageOffset() // 旧的压缩后的预测目标地址
 }
-
+// 传递给后端的元数据 (Meta)，用于在 Update 阶段知道当时是谁做出的预测
 class ITTageMeta(implicit p: Parameters) extends XSBundle with ITTageParams {
-  val provider          = ValidUndirectioned(UInt(log2Ceil(ITTageNTables).W))
-  val altProvider       = ValidUndirectioned(UInt(log2Ceil(ITTageNTables).W))
-  val altDiffers        = Bool()
-  val providerU         = Bool()
-  val providerCtr       = UInt(ITTageCtrBits.W)
-  val altProviderCtr    = UInt(ITTageCtrBits.W)
-  val allocate          = ValidUndirectioned(UInt(log2Ceil(ITTageNTables).W))
-  val providerTarget    = UInt(VAddrBits.W)
-  val altProviderTarget = UInt(VAddrBits.W)
-  val pred_cycle        = if (!env.FPGAPlatform) Some(UInt(64.W)) else None
+    val provider          = ValidUndirectioned(UInt(log2Ceil(ITTageNTables).W)) // 主预测来源表索引
+    val altProvider       = ValidUndirectioned(UInt(log2Ceil(ITTageNTables).W)) // 备选预测来源表索引
+    val altDiffers        = Bool() // 主备预测结果是否不同
+    val providerU         = Bool() // 主预测表的 u 位
+    val providerCtr       = UInt(ITTageCtrBits.W) // 主预测表的计数器
+    val altProviderCtr    = UInt(ITTageCtrBits.W) // 备选预测表的计数器
+    val allocate          = ValidUndirectioned(UInt(log2Ceil(ITTageNTables).W)) // 决定在哪个表分配新项
+    val providerTarget    = UInt(VAddrBits.W) // 主预测的完整目标地址
+    val altProviderTarget = UInt(VAddrBits.W) // 备选预测的完整目标地址
+    val pred_cycle        = if (!env.FPGAPlatform) Some(UInt(64.W)) else None // 调试用：预测发生的周期
 
-  override def toPrintable =
-    p"pvdr(v:${provider.valid} num:${provider.bits} ctr:$providerCtr u:$providerU tar:${Hexadecimal(providerTarget)}), " +
-      p"altpvdr(v:${altProvider.valid} num:${altProvider.bits}, ctr:$altProviderCtr, tar:${Hexadecimal(altProviderTarget)})"
-}
+    override def toPrintable =
+      p"pvdr(v:${provider.valid} num:${provider.bits} ctr:$providerCtr u:$providerU tar:${Hexadecimal(providerTarget)}), " +
+        p"altpvdr(v:${altProvider.valid} num:${altProvider.bits}, ctr:$altProviderCtr, tar:${Hexadecimal(altProviderTarget)})"
+  }
 
+// 假的 ITTAGE 模块 (用于配置中禁用 ITTAGE 时占位)
 class FakeITTageTable()(implicit p: Parameters) extends ITTageModule {
   val io = IO(new Bundle() {
     val req    = Input(Valid(new ITTageReq))
@@ -130,49 +146,67 @@ class FakeITTageTable()(implicit p: Parameters) extends ITTageModule {
 
 }
 
+// =================================================================================
+// 3. Region Table 模块
+// =================================================================================
+// Region Table 存储跳转目标的高位地址。多个 TAGE 表项可以共享同一个 Region，
+// 从而大大减少每个表项存储的位数
+// RegionEntry是Region Table 的单个表项
 class RegionEntry(implicit p: Parameters) extends ITTageBundle {
-  val valid  = Bool()
-  val region = UInt(RegionBits.W)
+  val valid  = Bool() // 有效标志
+  val region = UInt(RegionBits.W) // 高位地址
 }
 
+// RegionWays是Region Table 的模块，管理多个 Region 表项
+// 使用伪 LRU 替换策略来选择要替换的 Region 表项
 class RegionWays()(implicit p: Parameters) extends XSModule with ITTageParams {
   val io = IO(new Bundle {
+    // 读请求：来自各个 TAGE 表的指针
     val req_pointer = Input(Vec(ITTageNTables, UInt(log2Ceil(RegionNums).W)))
+    // 读响应：返回是否命中和 Region 数据
     val resp_hit    = Output(Vec(ITTageNTables, Bool()))
     val resp_region = Output(Vec(ITTageNTables, UInt(RegionBits.W)))
 
+    // 更新端口：用于 Update 阶段查找或分配 Region
     val update_region  = Input(Vec(RegionPorts, UInt(RegionBits.W)))
     val update_hit     = Output(Vec(RegionPorts, Bool()))
     val update_pointer = Output(Vec(RegionPorts, UInt(log2Ceil(RegionNums).W)))
 
+    // 写端口：写入新的 Region
     val write_valid   = Input(Bool())
     val write_region  = Input(UInt(RegionBits.W))
     val write_pointer = Output(UInt(log2Ceil(RegionNums).W))
   })
 
+  // 寄存器堆存储 Region
   val regions             = RegInit(VecInit(Seq.fill(RegionNums)(0.U.asTypeOf(new RegionEntry()))))
+  // 替换策略：PLRU (Pseudo Least Recently Used)
   val replacer            = ReplacementPolicy.fromString("plru", RegionNums)
   val replacer_touch_ways = Wire(Vec(1, Valid(UInt(log2Ceil(RegionNums).W))))
 
   val valids = VecInit((0 until RegionNums).map(w => regions(w).valid))
   val valid  = WireInit(valids.andR)
-  // write data
+  
+  // --- 写入逻辑 ---
+  // 检查要写入的 Region 是否已经存在
   val w_total_hits = VecInit((0 until RegionNums).map(w => regions(w).region === io.write_region && regions(w).valid))
   val w_hit        = w_total_hits.reduce(_ || _)
+  // 确定写入位置：如果命中则覆盖，如果有空位则用空位，否则使用 PLRU 替换
   val w_pointer    = Mux(w_hit, OHToUInt(w_total_hits), Mux(!valid, PriorityEncoder(~valids), replacer.way))
-  XSError(PopCount(w_total_hits) > 1.U, "region has multiple hits!\n")
-  XSPerfAccumulate("Region_entry_replace", !w_hit && valid && io.write_valid)
+  XSError(PopCount(w_total_hits) > 1.U, "region has multiple hits!\n") // 错误检查：不应有重复项
+  XSPerfAccumulate("Region_entry_replace", !w_hit && valid && io.write_valid) // 性能计数：替换发生次数
 
   io.write_pointer := w_pointer
-  // read and metaTarget update read ports
+  
+  // --- 读取逻辑 (预测阶段) ---
   for (i <- 0 until ITTageNTables) {
-    // read region use pointer
     io.resp_hit(i)    := regions(io.req_pointer(i)).valid
     io.resp_region(i) := regions(io.req_pointer(i)).region
   }
 
+  // --- 更新逻辑 (训练阶段) ---
   for (i <- 0 until RegionPorts) {
-    // When using metaTarget for updates, redefine the pointer
+    // 检查 Update 时的 Region 是否存在，或者是否正是当前正在写入的 Region (Bypass)
     val u_total_hits =
       VecInit((0 until RegionNums).map(w => regions(w).region === io.update_region(i) && regions(w).valid))
     val u_bypass  = (io.update_region(i) === io.write_region) && io.write_valid
@@ -182,45 +216,52 @@ class RegionWays()(implicit p: Parameters) extends XSModule with ITTageParams {
     io.update_pointer(i) := u_pointer
     XSError(PopCount(u_total_hits) > 1.U, "region has multiple hits!\n")
   }
-  // write
+  
+  // 执行写入
   when(io.write_valid) {
     when(!regions(w_pointer).valid) {
       regions(w_pointer).valid := true.B
     }
     regions(w_pointer).region := io.write_region
   }
+  // 更新 PLRU 状态
   replacer_touch_ways(0).valid := io.write_valid
   replacer_touch_ways(0).bits  := w_pointer
   replacer.access(replacer_touch_ways)
 }
 
+// =================================================================================
+// 4. ITTAGE Table 模块 (单个表)
+// =================================================================================
+// ITTageTable是ITTage的实现，管理多个 TAGE 表项
 class ITTageTable(
-    val nRows:    Int,
-    val histLen:  Int,
-    val tagLen:   Int,
-    val tableIdx: Int
+    val nRows:    Int,  // 表的行数（SRAM深度）
+    val histLen:  Int,  // 对应的历史长度
+    val tagLen:   Int,  // 标签Tag长度
+    val tableIdx: Int   // 表的索引
 )(implicit p: Parameters)
     extends ITTageModule with HasFoldedHistory {
   val io = IO(new Bundle() {
-    val req    = Flipped(DecoupledIO(new ITTageReq))
-    val resp   = Output(Valid(new ITTageResp))
-    val update = Input(new ITTageUpdate)
+    val req    = Flipped(DecoupledIO(new ITTageReq)) // 预测请求
+    val resp   = Output(Valid(new ITTageResp)) // 预测响应
+    val update = Input(new ITTageUpdate) // 更新请求
   })
+  // ITTage Table的SRAM的配置参数
+  val SRAM_SIZE = 128 // ITTage Table的SRAM大小
 
-  val SRAM_SIZE = 128
+  val foldedWidth = if (nRows >= SRAM_SIZE) nRows / SRAM_SIZE else 1 // 折叠宽度
+  val dataSplit   = if (nRows <= 2 * SRAM_SIZE) 1 else 2 // 数据分割：1表示不分块，2表示分块
 
-  val foldedWidth = if (nRows >= SRAM_SIZE) nRows / SRAM_SIZE else 1
-  val dataSplit   = if (nRows <= 2 * SRAM_SIZE) 1 else 2
-
+  // 错误检查：表的行数不能小于SRAM大小
   if (nRows < SRAM_SIZE) {
     println(f"warning: ittage table $tableIdx has small sram depth of $nRows")
   }
 
   // override val debug = true
   // bypass entries for tage update
-  val wrBypassEntries = 4
-
-  require(histLen == 0 && tagLen == 0 || histLen != 0 && tagLen != 0)
+  val wrBypassEntries = 4 // 写入 bypass 条目数
+  // 历史折叠信息配置 (Hash计算用)
+  require(histLen == 0 && tagLen == 0 || histLen != 0 && tagLen != 0) 
   val idxFhInfo    = (histLen, min(log2Ceil(nRows), histLen))
   val tagFhInfo    = (histLen, min(histLen, tagLen))
   val altTagFhInfo = (histLen, min(histLen, tagLen - 1))
@@ -228,21 +269,30 @@ class ITTageTable(
 
   def getFoldedHistoryInfo: Set[(Int, Int)] = allFhInfos.filter(_._1 > 0).toSet
 
-  private def computeTagAndHash(unhashed_idx: UInt, allFh: AllFoldedHistories): (UInt, UInt) =
+  // --- 哈希计算函数 ---
+  // 使用 PC 和折叠历史 (Folded History) 计算 Index 和 Tag
+  // 代码详细逻辑：如果历史长度大于0，则使用历史折叠信息计算 Index 和 Tag
+  // 否则，如果标签长度为0，则返回 Index 和 0.U
+  // 输入：PC 的低位索引和折叠历史
+  // 输出：Index 和 Tag
+  private def computeTagAndHash(unhashed_idx: UInt, allFh: AllFoldedHistories): (UInt, UInt) = // 计算标签和哈希值
     if (histLen > 0) {
-      val idx_fh     = allFh.getHistWithInfo(idxFhInfo).folded_hist
-      val tag_fh     = allFh.getHistWithInfo(tagFhInfo).folded_hist
-      val alt_tag_fh = allFh.getHistWithInfo(altTagFhInfo).folded_hist
+      val idx_fh     = allFh.getHistWithInfo(idxFhInfo).folded_hist // 使用历史折叠信息计算 Index
+      val tag_fh     = allFh.getHistWithInfo(tagFhInfo).folded_hist // 使用历史折叠信息计算 Tag
+      val alt_tag_fh = allFh.getHistWithInfo(altTagFhInfo).folded_hist // 使用历史折叠信息计算 Alt Tag
       // require(idx_fh.getWidth == log2Ceil(nRows))
-      val idx = (unhashed_idx ^ idx_fh)(log2Ceil(nRows) - 1, 0)
-      val tag = ((unhashed_idx >> log2Ceil(nRows)).asUInt ^ tag_fh ^ (alt_tag_fh << 1).asUInt)(tagLen - 1, 0)
+      val idx = (unhashed_idx ^ idx_fh)(log2Ceil(nRows) - 1, 0) // 计算 Index
+      val tag = ((unhashed_idx >> log2Ceil(nRows)).asUInt ^ tag_fh ^ (alt_tag_fh << 1).asUInt)(tagLen - 1, 0) // 计算 Tag
       (idx, tag)
     } else {
-      require(tagLen == 0)
-      (unhashed_idx(log2Ceil(nRows) - 1, 0), 0.U)
+      require(tagLen == 0) // 错误检查：标签长度不能为0
+      (unhashed_idx(log2Ceil(nRows) - 1, 0), 0.U) // 返回 Index 和 0.U
     }
-
-  def incCtr(ctr: UInt, taken: Bool): UInt = satUpdate(ctr, ITTageCtrBits, taken)
+  // --- 计数器更新函数 ---
+  // 更新计数器，使用饱和更新 (Saturated Update) 策略
+  // 输入：计数器和预测结果
+  // 输出：更新后的计数器
+  def incCtr(ctr: UInt, taken: Bool): UInt = satUpdate(ctr, ITTageCtrBits, taken) // 计数器更新函数
 
   class ITTageEntry extends ITTageBundle {
     val valid         = Bool()
@@ -285,9 +335,10 @@ class ITTageTable(
   table.io.r.req.valid       := io.req.fire
   table.io.r.req.bits.setIdx := s0_idx
 
+  // 读取表项数据
   val table_read_data = table.io.r.resp.data(0)
-
-  val s1_req_rhit = table_read_data.valid && table_read_data.tag === s1_tag
+  // 如果表项命中且Tag匹配，则设置s1_req_rhit为真
+  val s1_req_rhit = table_read_data.valid && table_read_data.tag === s1_tag 
 
   val read_write_conflict    = io.update.valid && io.req.valid
   val s1_read_write_conflict = RegEnable(read_write_conflict, io.req.valid)
@@ -578,10 +629,12 @@ class ITTage(implicit p: Parameters) extends BaseITTage {
   // When the entry corresponding to the pointer is valid and does not use PCRegion, use rTable region.
   val region_targets = Wire(Vec(ITTageNTables, UInt(VAddrBits.W)))
   for (i <- 0 until ITTageNTables) {
+    // 如果Region表项命中且不使用PCRegion，则使用Region表项的Region和偏移量
+    // 否则，使用PC的Region和偏移量
     region_targets(i) := Mux(
-      rTable.io.resp_hit(i) && !region_r_target_offset(i).usePCRegion,
-      Cat(rTable.io.resp_region(i), region_r_target_offset(i).offset),
-      Cat(targetGetRegion(s2_pc_dup(0).getAddr()), region_r_target_offset(i).offset)
+      rTable.io.resp_hit(i) && !region_r_target_offset(i).usePCRegion, // 如果Region表项命中且不使用PCRegion
+      Cat(rTable.io.resp_region(i), region_r_target_offset(i).offset), // 使用Region表项的Region和偏移量
+      Cat(targetGetRegion(s2_pc_dup(0).getAddr()), region_r_target_offset(i).offset) // 使用PC的Region和偏移量
     )
   }
 
